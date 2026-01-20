@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Your self</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <h2>Register Here</h2>
+  <input type="email" id="email" placeholder="Enter your email"><br><br>
+  <input type="password" id="password" placeholder="Enter your password"><br><br>
+  <select id="role">
+    <option value="User">User</option>
+    <option value="Admin">Admin</option><br><br>
+  </select>
+  <button onclick="register()">Register</button>
+  <p>Already registered? <a href="login.html">Login here</a></p>
+  <script type="module" src="../JS/firebase.js"></script>
+  <script type="module" src="../JS/auth.js"></script>
+</body>
+</html>

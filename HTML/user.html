@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <h2>Welcome User</h2>
+  <div class="container">
+    <h2>Available EV Bunks</h2>
+    <div id="bunks"></div><br>
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script type="module" src="../JS/firebase.js"></script>
+  <script type="module" src="../JS/user.js"></script>
+  <script type="module" src="../JS/auth.js"></script>
+  <script>
+    loadBunk();
+  </script>
+</body>
+</html>
